@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" id="payment-page">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payment - Kartik Craft Product</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER (fixed) -->
+  <header class="fixed-header">
+    <div class="container header-container">
+      <h1 class="logo">Kartik Crafts</h1>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="payment.html">Payment</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- PAYMENT SECTION -->
+  <section class="payment">
+    <div class="container">
+      <h2>Secure Payment Gateway</h2>
+      <div id="product-details">
+        <!-- Product name & price to pay, loaded dynamically -->
+      </div>
+
+      <!-- Payment form -->
+      <form id="payment-form" class="payment-form">
+        <label for="card-number">Card Number</label>
+        <input
+          type="text"
+          id="card-number"
+          placeholder="1234 5678 9012 3456"
+          required
+        />
+        <label for="expiry">Expiry Date</label>
+        <input type="text" id="expiry" placeholder="MM/YY" required />
+        <label for="cvv">CVV</label>
+        <input type="password" id="cvv" placeholder="123" required />
+        <button type="submit" class="btn pay-btn">Pay Now</button>
+      </form>
+
+      <!-- Payment confirmation -->
+      <div id="payment-result" class="payment-result"></div>
+
+      <button id="toggle-transactions" class="btn toggle-trans-btn">
+        Show Recent Transactions
+      </button>
+
+      <!-- Transaction History Section -->
+      <div id="transactions" class="transactions" style="display: none;">
+        <h3>Recent Transactions</h3>
+        <ul id="transaction-list">
+          <!-- Recent transactions will be listed here with the new UI design -->
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 Kartik Craft Product. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

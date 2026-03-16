@@ -1,0 +1,225 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Handmade Clay Ganesha Idol",
+      "price": 2499,
+      "category": "Religious",
+      "material": "Terracotta Clay",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2022/1/DQ/HI/FM/145753326/clay-ganesh-statue.jpeg",
+      "rating": 4.8,
+      "description": "Eco-friendly clay idol with natural colors"
+    },
+    {
+      "id": 2,
+      "name": "Bamboo Wall Hanging",
+      "price": 1899,
+      "category": "Home Decor",
+      "material": "Bamboo",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzRd4vPnyukX5ad1f7Lp5ZMsKj1uRqv1oWaQ&s",
+      "rating": 4.5,
+      "description": "Handwoven bamboo wall art"
+    },
+    {
+      "id": 3,
+      "name": "Brass Diya Set",
+      "price": 999,
+      "category": "Religious",
+      "material": "Brass",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5CKHT_pxEibkvmFm10fYneT6Bh1tdBL92SA&s",
+      "rating": 4.7,
+      "description": "Traditional brass diyas set"
+    },
+    {
+      "id": 4,
+      "name": "Handwoven Cotton Durrie",
+      "price": 3499,
+      "category": "Home Decor",
+      "material": "Cotton",
+      "image": "https://shop.gaatha.com/image/catalog/Kalavilasa/31_08_2023/08-cotton-durrie-(2).jpg",
+      "rating": 4.6,
+      "description": "Traditional geometric rug"
+    },
+    {
+      "id": 5,
+      "name": "Wooden Handicraft Box",
+      "price": 899,
+      "category": "Decor",
+      "material": "Sheesham Wood",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB0MffSEX2joyvZIEgStQgPi2nsZO12Is76g&s",
+      "rating": 4.4,
+      "description": "Carved wooden jewelry box"
+    },
+    {
+      "id": 6,
+      "name": "Traditional Madhubani Painting",
+      "price": 2499,
+      "category": "Art",
+      "material": "Handmade Paper",
+      "image": "https://i.etsystatic.com/19786224/r/il/c0c4f2/3203347026/il_570xN.3203347026_qcqf.jpg",
+      "rating": 4.8,
+      "description": "Authentic Bihar folk art"
+    },
+    {
+      "id": 7,
+      "name": "Jute Handbag",
+      "price": 799,
+      "category": "Fashion",
+      "material": "Jute",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Kna7QK9yamcceKRrvuY2ropocGySbssHPg&s",
+      "rating": 4.3,
+      "description": "Eco-friendly jute tote"
+    },
+    {
+      "id": 8,
+      "name": "Blue Pottery Vase",
+      "price": 1599,
+      "category": "Decor",
+      "material": "Ceramic",
+      "image": "data:image/webp;base64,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",
+      "rating": 4.5,
+      "description": "Hand-painted ceramic vase"
+    },
+    {
+      "id": 9,
+      "name": "Silver Tribal Jewelry Set",
+      "price": 2999,
+      "category": "Jewelry",
+      "material": "Silver",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuZ3ptsaAM8_VV_Srmg9k5f-TPA5AE06-n5g&s",
+      "rating": 4.7,
+      "description": "Traditional tribal necklace set"
+    },
+    {
+      "id": 10,
+      "name": "Bidriware Hookah Base",
+      "price": 4299,
+      "category": "Decor",
+      "material": "Metal Alloy",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScMIlO5DF1Hp4dSpLVJP8Ccw2jLDXSUflaKA&s",
+      "rating": 4.6,
+      "description": "Traditional silver inlay craft"
+    },
+        {
+          "id": 11,
+          "name": "Banarasi Silk Saree",
+          "price": 4499,
+          "category": "Fashion",
+          "material": "Pure Silk",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzAXIuEpJr2kjm3kfODO7TrA7_Rp3MXyEN5YqUA3pWQWhBGTTFabIE5KiRhkDcBZ58zr4&usqp=CAU",
+          "rating": 4.7,
+          "description": "Handwoven Banarasi silk saree with gold zari work"
+        },
+        {
+          "id": 12,
+          "name": "Blue Pottery Tea Set",
+          "price": 1899,
+          "category": "Kitchenware",
+          "material": "Ceramic",
+          "image": "data:image/jpeg;base64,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",
+          "rating": 4.5,
+          "description": "Traditional Jaipur blue pottery 6-piece tea set"
+        },
+        {
+          "id": 13,
+          "name": "Sandalwood Ganesha Statue",
+          "price": 2999,
+          "category": "Religious",
+          "material": "Sandalwood",
+          "image": "https://5.imimg.com/data5/BY/CQ/MY-2974090/sandalwood-ganesha-statue-1000x1000.jpg",
+          "rating": 4.8,
+          "description": "Hand-carved sandalwood deity statue with intricate details"
+        },
+        {
+          "id": 14,
+          "name": "Dhokra Tribal Elephant",
+          "price": 2499,
+          "category": "Home Decor",
+          "material": "Bell Metal",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJd6gjFsHjZafHnr66zR2nnJNDSLPXP4h381RI53WjH2cR72oQZGa1qgd92W2IVLdpbA&usqp=CAU",
+          "rating": 4.6,
+          "description": "Traditional lost-wax casting metal craft from Bastar"
+        },
+        {
+          "id": 15,
+          "name": "Kantha Stitch Quilt",
+          "price": 3299,
+          "category": "Home Decor",
+          "material": "Cotton",
+          "image": "https://i.ebayimg.com/images/g/XX8AAOSwCzZkKQBs/s-l1600.webp",
+          "rating": 4.7,
+          "description": "Hand-stitched Bengali kantha embroidery quilt"
+        },
+        {
+          "id": 16,
+          "name": "Pattachitra Painting",
+          "price": 1999,
+          "category": "Art",
+          "material": "Cotton Canvas",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKjsQsWiubo03f-pqIAnm_sZN566lvIipUlg&s",
+          "rating": 4.6,
+          "description": "Traditional Odisha cloth-based scroll painting"
+        },
+        {
+          "id": 17,
+          "name": "Marble Inlay Tabletop",
+          "price": 5499,
+          "category": "Home Decor",
+          "material": "Marble",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Jv-h_nIZyh54Vrn_7ckT2E1K0vlBZ4NYRQ&s",
+          "rating": 4.9,
+          "description": "Agra-style pietra dura marble inlay work"
+        },
+        {
+          "id": 18,
+          "name": "Bamboo Planters Set",
+          "price": 899,
+          "category": "Home Decor",
+          "material": "Bamboo",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTLADX2wbxM8uajdMAK_EKqZY2DxNt-Uuo8w&s",
+          "rating": 4.4,
+          "description": "Handwoven eco-friendly bamboo planters"
+        },
+        {
+          "id": 19,
+          "name": "Pashmina Shawl",
+          "price": 6999,
+          "category": "Fashion",
+          "material": "Cashmere",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsxkIQTopeNcP42U5HIt9_ngA2dVNsIvQgKQ&s",
+          "rating": 4.8,
+          "description": "Genuine Kashmiri handwoven pashmina shawl"
+        },
+        {
+          "id": 20,
+          "name": "Brass Temple Bell",
+          "price": 1299,
+          "category": "Religious",
+          "material": "Brass",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3cBgOIGWqM6yQku7yoOnFlUVrp3WpT8Tmg&s",
+          "rating": 4.5,
+          "description": "Traditional South Indian style ritual bell"
+        },
+        {
+          "id": 22,
+          "name": "Coconut Shell Lamp",
+          "price": 799,
+          "category": "Home Decor",
+          "material": "Coconut",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-PbKzzKSTSGSaI9grCdN_XnyZpxbjSNszw&s",
+          "rating": 4.3,
+          "description": "Handcrafted eco-friendly coconut shell lamp"
+        },
+      
+        {
+          "id": 29,
+          "name": "Handwoven Jute Rug",
+          "price": 2899,
+          "category": "Home Decor",
+          "material": "Jute",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFDmwcbHi30xts4UHTPhQdAjcywbzYdZUnsw&s",
+          "rating": 4.6,
+          "description": "Eco-friendly handwoven jute floor mat"
+        }
+      ]
+    }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" id="cart-page">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart - Kartik Craft Product</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER (fixed) -->
+  <header class="fixed-header">
+    <div class="container header-container">
+      <h1 class="logo">Kartik Crafts</h1>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- CART CONTENT -->
+  <section class="cart">
+    <div class="container">
+      <h2>Your Cart</h2>
+      <div id="cart-items" class="cart-items">
+        <!-- Cart items loaded dynamically -->
+      </div>
+      <div id="empty-cart" class="empty-cart">Your cart is empty.</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 Kartik Craft Product. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
